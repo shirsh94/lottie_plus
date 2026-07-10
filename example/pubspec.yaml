@@ -1,0 +1,32 @@
+name: lottie_example
+version: 1.0.0+1
+description: Focused showcase for the lottie_plus package.
+publish_to: none
+
+environment:
+  sdk: "^3.11.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  lottie_plus:
+    path: ../
+
+dev_dependencies:
+  flutter_lints:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/heart.json
+    - assets/loading.json
+    - assets/thumbs_up.json
+    - assets/fireworks.json
+    - assets/gradient.json
+    - assets/menu.json
+    - assets/sticker.json
+    - assets/logo.json
+    - assets/wave.json
