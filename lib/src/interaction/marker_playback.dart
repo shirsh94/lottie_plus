@@ -61,8 +61,7 @@ class LottieMarkerPlayback {
     LottieComposition composition,
     double distance,
   ) {
-    final compositionDuration =
-        composition.duration ?? const Duration(milliseconds: 300);
+    final compositionDuration = composition.duration;
     final totalMilliseconds = math.max(1, compositionDuration.inMilliseconds);
     final milliseconds = (totalMilliseconds * distance).round().clamp(
       1,

@@ -6,7 +6,6 @@ import 'package:http/http.dart' as http;
 import '../lottie_builder.dart';
 import '../core/composition.dart';
 import '../../lottie_plus.dart';
-import '../../lottie_plus.dart';
 
 /// Controls a [StateMachine] imperatively.
 class LottieStateMachineController<T> extends ChangeNotifier {

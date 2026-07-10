@@ -1,6 +1,5 @@
 import 'dart:async';
 import 'dart:collection';
-import 'dart:typed_data';
 import 'package:archive/archive.dart';
 import 'package:flutter/foundation.dart';
 import '../../core/composition.dart';
@@ -341,7 +340,7 @@ class SmartCache implements LottieCompositionCache {
       return true;
     }
     await _ensureReady();
-    return _readBytesFromDisk(key) != null;
+    return await _readBytesFromDisk(key) != null;
   }
 
   /// Loads [providers] into the cache ahead of time.

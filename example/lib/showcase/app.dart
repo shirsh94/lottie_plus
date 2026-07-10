@@ -3,8 +3,7 @@ import 'package:lottie_plus/lottie_plus.dart';
 
 import 'home_page.dart';
 
-const showcaseNetworkUrl =
-    'https://raw.githubusercontent.com/xvrh/lottie-flutter/master/example/assets/Mobilo/A.json';
+const showcaseNetworkUrl ='https://github.com/shirsh94/lottie_plus/blob/main/example/assets/menu.json';
 
 /// Latest smart-cache stats updated by [runLottieShowcaseApp].
 SmartCacheStats? showcaseLottieCacheStats;

@@ -96,7 +96,7 @@ class LottieTheme {
       fill: primary,
       stroke: stroke ?? _darken(primary, 0.15),
       gradient: gradient ?? [primary, secondary ?? _lighten(primary, 0.2)],
-      shadowColor: shadowColor ?? primary.withValues(alpha: 0.35),
+      shadowColor: shadowColor ?? primary.withOpacity(0.35),
       transformColor: transformColor,
     );
   }

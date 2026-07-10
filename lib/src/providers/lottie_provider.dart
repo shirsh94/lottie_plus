@@ -1,4 +1,3 @@
-import 'dart:typed_data';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import '../core/composition.dart';
@@ -137,6 +136,8 @@ class LottieCache implements LottieCompositionCache {
   }
 
   /// The number of entries in the cache.
+  @override
+  @override
   int get count => _cache.length;
 }
 

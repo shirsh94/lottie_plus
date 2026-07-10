@@ -1,5 +1,4 @@
 import 'dart:io';
-import 'dart:typed_data';
 import 'package:archive/archive.dart';
 import 'package:flutter/foundation.dart';
 import 'package:path/path.dart' as p;
@@ -105,7 +104,7 @@ class IoLottieSmartDiskStore implements LottieSmartDiskStore {
     final fileName = '${_safeFileName(key)}.bin';
     final file = File(p.join(_directory!.path, fileName));
     final payload = compression
-        ? Uint8List.fromList(GZipEncoder().encode(bytes) ?? bytes)
+        ? Uint8List.fromList(GZipEncoder().encode(bytes))
         : bytes;
     await file.writeAsBytes(payload, flush: true);
     _entries[key] = _DiskEntry(

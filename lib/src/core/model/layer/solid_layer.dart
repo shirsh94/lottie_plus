@@ -26,7 +26,7 @@ class SolidLayer extends BaseLayer {
     Matrix4 parentMatrix, {
     required int parentAlpha,
   }) {
-    var backgroundAlpha = layerModel.solidColor.a;
+    var backgroundAlpha = layerModel.solidColor.opacity;
     if (backgroundAlpha == 0) {
       return;
     }

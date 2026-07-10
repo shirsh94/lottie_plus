@@ -40,7 +40,7 @@ class MarkerController extends ChangeNotifier {
     unbind();
     _controller = controller;
     _composition = composition;
-    controller.duration = composition.duration ?? controller.duration;
+    controller.duration = composition.duration;
     this.onMarkerReached = onMarkerReached;
     this.onLoopComplete = onLoopComplete;
     this.onSegmentFinished = onSegmentFinished;
@@ -261,7 +261,7 @@ class _LottieMarkerHostState extends State<LottieMarkerHost>
       return;
     }
 
-    _controller.duration = composition.duration ?? _controller.duration;
+    _controller.duration = composition.duration;
     markerController?.bind(
       controller: _controller,
       composition: composition,

@@ -43,9 +43,7 @@ class StrokeContent extends BaseStrokeContent {
     if (_hidden) {
       return;
     }
-    paint.color = _colorAnimation.value.withAlpha(
-      (paint.color.a * 255).toInt(),
-    );
+    paint.color = _colorAnimation.value.withAlpha(paint.color.alpha);
     if (_colorFilterAnimation != null) {
       paint.colorFilter = _colorFilterAnimation!.value;
     }

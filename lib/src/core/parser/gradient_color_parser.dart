@@ -172,7 +172,7 @@ class GradientColorParser {
         continue;
       }
       if (i == colorStopPositions.length - 1 && position >= colorStopPosition) {
-        return colorStopColors[i].withValues(alpha: opacity);
+        return colorStopColors[i].withOpacity(opacity);
       }
       // We found the position in which position is between i - 1 and i.
       var distanceBetweenColors =
@@ -183,9 +183,9 @@ class GradientColorParser {
       var lowerColor = colorStopColors[i - 1];
       return GammaEvaluator.evaluate(
         percentage,
-        lowerColor.withValues(alpha: 1),
-        upperColor.withValues(alpha: 1),
-      ).withValues(alpha: opacity);
+        lowerColor.withOpacity(1),
+        upperColor.withOpacity(1),
+      ).withOpacity(opacity);
     }
     throw Exception('Unreachable code.');
   }
@@ -198,7 +198,7 @@ class GradientColorParser {
   ) {
     if (opacityStopOpacities.length < 2 ||
         position <= opacityStopPositions[0]) {
-      return color.withValues(alpha: opacityStopOpacities[0]);
+      return color.withOpacity(opacityStopOpacities[0]);
     }
     for (var i = 1; i < opacityStopPositions.length; i++) {
       var opacityStopPosition = opacityStopPositions[i];
@@ -221,7 +221,7 @@ class GradientColorParser {
           percentage,
         )!;
       }
-      return color.withValues(alpha: opacity);
+      return color.withOpacity(opacity);
     }
     throw Exception('Unreachable code.');
   }

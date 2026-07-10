@@ -216,7 +216,7 @@ class _LottieTimelineState extends State<LottieTimeline> {
     final textStyle = DefaultTextStyle.of(context).style;
     final mutedStyle = textStyle.copyWith(
       fontSize: 12,
-      color: textStyle.color?.withValues(alpha: 0.72),
+      color: textStyle.color?.withOpacity(0.72),
     );
 
     final timeline = SizedBox(

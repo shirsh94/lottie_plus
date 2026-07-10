@@ -74,7 +74,7 @@ class DropShadowKeyframeAnimation {
         _createCallback(callback, (c) => c?.color ?? const Color(0xff000000)),
       );
       _opacity.setValueCallback(
-        _createCallback(callback, (c) => c?.color.a ?? 1),
+        _createCallback(callback, (c) => c?.color.opacity ?? 1.0),
       );
       _direction.setValueCallback(
         _createCallback(callback, (c) => c?.direction ?? 0),

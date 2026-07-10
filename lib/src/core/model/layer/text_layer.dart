@@ -186,7 +186,7 @@ class TextLayer extends BaseLayer {
       // fall back to the document color
       fillPaintColor = documentData.color;
     }
-    _fillPaint.color = fillPaintColor.withValues(alpha: _fillPaint.color.a);
+    _fillPaint.color = fillPaintColor.withAlpha(_fillPaint.color.alpha);
 
     Color strokePaintColor;
     if (_strokeColorCallbackAnimation != null) {
@@ -197,9 +197,7 @@ class TextLayer extends BaseLayer {
     } else {
       strokePaintColor = documentData.strokeColor;
     }
-    _strokePaint.color = strokePaintColor.withValues(
-      alpha: _strokePaint.color.a,
-    );
+    _strokePaint.color = strokePaintColor.withAlpha(_strokePaint.color.alpha);
 
     // These opacity values are in the range 0 to 100.
     var transformOpacity = transform.opacity?.value ?? 100;
